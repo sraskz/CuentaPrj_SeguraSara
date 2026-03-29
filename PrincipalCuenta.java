@@ -7,6 +7,10 @@ import java.util.List;
 import java.util.Scanner;
 
 public class PrincipalCuenta {
+  /**
+   * Ejecuta el programa principal y gestiona el flujo del menú de usuario.
+   * @param args los argumentos de la línea de comandos
+   */
   public static void main(String[] args) {
     Scanner sc = new Scanner(System.in);
     List<Cuenta> cuentas = new ArrayList<>();
