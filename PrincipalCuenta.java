@@ -86,7 +86,6 @@ public class PrincipalCuenta {
             int seleccion = Integer.parseInt(sc.nextLine().trim()) - 1;
             if (seleccion >= 0 && seleccion < cuentas.size()) {
               actual = seleccion;
-              // 2. ASIGNACIÓN CLAVE: vinculamos la cuenta seleccionada a nuestra variable
               cuentaActual = cuentas.get(actual); 
               System.out.println("Cuenta seleccionada: " + cuentaActual.getCodCuenta());
             } else {
